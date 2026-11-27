@@ -1,5 +1,9 @@
 # 🚗 FP Selection
 
+## 📸 Preview
+
+![FP Selection Preview](image.png)
+
 A responsive automotive website developed to showcase vehicle models through a modern and interactive interface.
 
 ## ✨ Features
