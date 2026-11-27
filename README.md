@@ -28,3 +28,13 @@ Visit my portfolio: https://vitin2212.github.io/
 Victor
 
 GitHub: https://github.com/vitin2212
+
+---
+
+## 📚 What I Learned
+
+- Building responsive web layouts.
+- Structuring pages with HTML5.
+- Styling interfaces with CSS3.
+- Creating interactive elements with JavaScript.
+- Organizing project files and assets.
